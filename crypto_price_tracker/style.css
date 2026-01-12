@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+body.light {
+  background: #f8fafc;
+  color: #111;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+input, button {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.ticker {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.coin {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+  min-width: 180px;
+  text-align: center;
+}
+
+body.light .coin {
+  background: #e2e8f0;
+}
+
+.up { color: #22c55e; }
+.down { color: #ef4444; }
+
+#alertMsg {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  .controls {
+    flex-direction: column;
+  }
+}

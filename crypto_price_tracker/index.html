@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crypto Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+<header>
+  <h1>🚀 Crypto Dashboard</h1>
+  <button id="themeToggle">🌙 Switch Mode</button>
+</header>
+
+<section class="controls">
+  <input id="search" placeholder="Search coin (e.g. bitcoin)" list="coinList" />
+<datalist id="coinList"></datalist>
+  <input id="alertPrice" type="number" placeholder="Alert price (USD)" />
+  <button id="setAlert">Set Alert</button>
+</section>
+
+<div id="alertMsg"></div>
+
+<div class="ticker" id="ticker">Loading...</div>
+
+<canvas id="chart" height="120"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
